@@ -1,0 +1,14 @@
+body{
+ background-image: -moz-linear-gradient(left, rgb(200, 227, 238), rgb(255, 220, 250)); 
+}
+.parent{
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.384);
+}
+.numbers .col-3 {
+  transition: 0.2s
+}
+
+
+.numbers .col-3:active {
+  opacity: 0.4;
+}
